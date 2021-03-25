@@ -1,3 +1,7 @@
+# FreeTTD
+## What is this game?
+This game is a remake of OpenTTD and Transport Tycoon Deluxe using the Godot Game Engine
+
 # Licenses
 ## What license is used for the scripts
 All scripts are MIT license
